@@ -1,6 +1,7 @@
 {
   "dockerComposeFile": "./docker-compose.yml",
   "service": "game",
+  "logLevel": "trace",
   "workspaceFolder": "/home/node/game",
   "forwardPorts": [3000],
   // These settings make sure that the created files (lake-packages etc.) are owned
